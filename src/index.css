@@ -147,8 +147,9 @@ html {
 }
 .time-ruler {
   height: 22px;
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
   align-items: flex-start;
   font-family: var(--font-mono);
   font-size: 8px;
@@ -156,23 +157,17 @@ html {
 }
 .timeline-track {
   display: flex;
-  gap: 4px;
+  gap: 5px;
   position: relative;
   height: 16px;
   margin-top: 6px;
 }
 .timeline-track > span {
-  background: rgba(0, 220, 130, 0.16);
-  border: 1px solid rgba(0, 220, 130, 0.3);
+  background: rgba(0, 220, 130, 0.14);
+  border: 1px solid rgba(0, 220, 130, 0.28);
   border-radius: 2px;
   flex: 1;
-}
-.timeline-track > span:nth-child(2) {
-  flex: 1.8;
-  background: rgba(0, 220, 130, 0.3);
-}
-.timeline-track > span:nth-child(3) {
-  flex: 0.8;
+  transition: all 0.2s ease;
 }
 .timeline-track > i {
   position: absolute;

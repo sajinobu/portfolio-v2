@@ -19,8 +19,8 @@ const Hero = () => {
     return () => clearInterval(interval);
   }, [isPlaying]);
 
-  // Determine active frame based on playhead position
-  const activeFrame = playheadPercent < 35 ? 0 : playheadPercent < 68 ? 1 : 2;
+  // Determine active frame based on playhead position (3 equal 10-second segments)
+  const activeFrame = playheadPercent < 33.33 ? 0 : playheadPercent < 66.67 ? 1 : 2;
 
   // Format seconds based on playhead percentage (0 to 30 seconds)
   const currentSeconds = Math.round((playheadPercent / 100) * 30);
@@ -140,7 +140,7 @@ const Hero = () => {
                       : 'border-light-border dark:border-dark-border opacity-85'
                   }`}
                   onClick={() => {
-                    setPlayheadPercent(18);
+                    setPlayheadPercent(16.7);
                     const el = document.getElementById('projects');
                     if (el) el.scrollIntoView({ behavior: 'smooth' });
                   }}
@@ -349,7 +349,7 @@ const Hero = () => {
                       : 'border-light-border dark:border-dark-border opacity-85'
                   }`}
                   onClick={() => {
-                    setPlayheadPercent(82);
+                    setPlayheadPercent(83.3);
                     const el = document.getElementById('projects');
                     if (el) el.scrollIntoView({ behavior: 'smooth' });
                   }}
@@ -475,18 +475,29 @@ const Hero = () => {
                 className="reel-timeline cursor-pointer group/timeline select-none" 
                 title="Click anywhere to scrub timeline"
               >
-                <div className="time-ruler text-light-muted dark:text-dark-muted flex justify-between text-[7.5px]">
-                  <span className={activeFrame === 0 ? 'text-brand-green font-bold' : ''}>00:00 [CODE]</span>
-                  <span className={activeFrame === 1 ? 'text-brand-green font-bold' : ''}>00:10 [TIMELINE]</span>
-                  <span className={activeFrame === 2 ? 'text-brand-green font-bold' : ''}>00:20 [MOTION]</span>
-                  <span>00:30</span>
+                <div className="time-ruler text-light-muted dark:text-dark-muted text-[7.5px]">
+                  <div className="flex items-center">
+                    <span className={`transition-colors duration-200 ${activeFrame === 0 ? 'text-brand-green font-bold' : ''}`}>
+                      00:00 [CODE]
+                    </span>
+                  </div>
+                  <div className="flex items-center">
+                    <span className={`transition-colors duration-200 ${activeFrame === 1 ? 'text-brand-green font-bold' : ''}`}>
+                      00:10 [TIMELINE]
+                    </span>
+                  </div>
+                  <div className="flex items-center justify-between">
+                    <span className={`transition-colors duration-200 ${activeFrame === 2 ? 'text-brand-green font-bold' : ''}`}>
+                      00:20 [MOTION]
+                    </span>
+                    <span className="text-light-muted/60 dark:text-dark-muted/60 font-mono">00:30</span>
+                  </div>
                 </div>
 
                 <div className="timeline-track relative">
-                  <span className={activeFrame === 0 ? 'border-brand-green bg-brand-green/30' : ''} />
-                  <span className={activeFrame === 1 ? 'border-brand-green bg-brand-green/35' : ''} />
-                  <span className={activeFrame === 2 ? 'border-brand-green bg-brand-green/30' : ''} />
-                  <span />
+                  <span className={`transition-all duration-300 ${activeFrame === 0 ? '!border-brand-green !bg-brand-green/35 shadow-[0_0_10px_rgba(0,220,130,0.2)]' : ''}`} />
+                  <span className={`transition-all duration-300 ${activeFrame === 1 ? '!border-brand-green !bg-brand-green/35 shadow-[0_0_10px_rgba(0,220,130,0.2)]' : ''}`} />
+                  <span className={`transition-all duration-300 ${activeFrame === 2 ? '!border-brand-green !bg-brand-green/35 shadow-[0_0_10px_rgba(0,220,130,0.2)]' : ''}`} />
                   
                   {/* Dynamic Playhead Needle */}
                   <i 
