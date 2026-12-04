@@ -10,6 +10,7 @@ import CustomCursor from './components/CustomCursor';
 import SoftwarePage from './pages/SoftwarePage';
 import VideosPage from './pages/VideosPage';
 import VideoModal from './components/VideoModal';
+import SoftwareModal from './components/SoftwareModal';
 
 function App() {
   const [currentView, setCurrentView] = useState(() => {
@@ -21,6 +22,7 @@ function App() {
   });
 
   const [selectedVideo, setSelectedVideo] = useState(null);
+  const [selectedSoftware, setSelectedSoftware] = useState(null);
 
   // Sync with browser back/forward buttons
   useEffect(() => {
@@ -40,12 +42,15 @@ function App() {
     return () => window.removeEventListener('popstate', handlePopState);
   }, []);
 
-  // Lock body scroll when video modal is open
+  // Lock body scroll when either video or software modal is open
   useEffect(() => {
-    if (!selectedVideo) return;
+    if (!selectedVideo && !selectedSoftware) return;
 
     const handleKeyDown = (e) => {
-      if (e.key === 'Escape') setSelectedVideo(null);
+      if (e.key === 'Escape') {
+        setSelectedVideo(null);
+        setSelectedSoftware(null);
+      }
     };
 
     const prevOverflow = document.body.style.overflow;
@@ -56,7 +61,7 @@ function App() {
       document.body.style.overflow = prevOverflow;
       window.removeEventListener('keydown', handleKeyDown);
     };
-  }, [selectedVideo]);
+  }, [selectedVideo, selectedSoftware]);
 
   const navigateTo = (view, targetSection) => {
     setCurrentView(view);
@@ -86,6 +91,7 @@ function App() {
             <ProjectsPreview 
               onNavigate={navigateTo} 
               onOpenVideo={setSelectedVideo} 
+              onOpenSoftware={setSelectedSoftware}
             />
             <Skills />
             <Contact />
@@ -93,7 +99,10 @@ function App() {
         )}
 
         {currentView === 'software' && (
-          <SoftwarePage onBack={() => navigateTo('home', 'projects')} />
+          <SoftwarePage 
+            onBack={() => navigateTo('home', 'projects')} 
+            onOpenSoftware={setSelectedSoftware}
+          />
         )}
 
         {currentView === 'videos' && (
@@ -108,6 +117,12 @@ function App() {
       <VideoModal 
         project={selectedVideo} 
         onClose={() => setSelectedVideo(null)} 
+      />
+
+      {/* Global Software Modal */}
+      <SoftwareModal 
+        project={selectedSoftware} 
+        onClose={() => setSelectedSoftware(null)} 
       />
     </div>
   );

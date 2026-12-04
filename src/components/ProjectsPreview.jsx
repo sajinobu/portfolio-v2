@@ -2,7 +2,7 @@
 import { softwareProjects } from '../data/softwareProjects';
 import { videoProjects } from '../data/videoProjects';
 
-const ProjectsPreview = ({ onNavigate, onOpenVideo }) => {
+const ProjectsPreview = ({ onNavigate, onOpenVideo, onOpenSoftware }) => {
   const featuredSoftware = softwareProjects.slice(0, 3);
   const featuredVideos = [
     videoProjects.find((p) => p.id === 'green-sahara') || videoProjects[0],
@@ -58,10 +58,12 @@ const ProjectsPreview = ({ onNavigate, onOpenVideo }) => {
                 {featuredSoftware.map((item) => (
                   <div
                     key={item.id}
-                    className="p-3 rounded-lg border border-light-border/60 dark:border-dark-border/60 bg-light-bg dark:bg-dark-bg/60 flex items-center justify-between gap-3"
+                    onClick={() => onOpenSoftware && onOpenSoftware(item)}
+                    className="p-3 rounded-lg border border-light-border/60 dark:border-dark-border/60 bg-light-bg dark:bg-dark-bg/60 flex items-center justify-between gap-3 cursor-pointer hover:border-brand-green/50 dark:hover:border-brand-green/50 transition-all duration-200 group/item"
+                    title={`View ${item.title} multi-page overview`}
                   >
                     <div>
-                      <h4 className="font-display text-xs md:text-sm font-bold text-light-text dark:text-dark-text">
+                      <h4 className="font-display text-xs md:text-sm font-bold text-light-text dark:text-dark-text group-hover/item:text-brand-green transition-colors">
                         {item.title}
                       </h4>
                       <p className="font-sans text-[11px] text-light-muted dark:text-dark-muted line-clamp-1">

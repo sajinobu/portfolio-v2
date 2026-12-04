@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1d" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#070b14" />
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00DC82" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.8" />
+    </linearGradient>
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.8" />
+    </linearGradient>
+    <linearGradient id="chart-area" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00DC82" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#00DC82" stop-opacity="0.0" />
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#334155" stroke-width="0.5" stroke-opacity="0.25" />
+    </pattern>
+  </defs>
+
+  <!-- Background Canvas with Grid -->
+  <rect width="1200" height="750" fill="url(#bg-grad)" />
+  <rect width="1200" height="750" fill="url(#grid)" />
+
+  <!-- Ambient Glow Behind App Window -->
+  <circle cx="600" cy="375" r="320" fill="#00DC82" opacity="0.05" filter="blur(60px)" />
+  <circle cx="850" cy="250" r="250" fill="#38bdf8" opacity="0.04" filter="blur(60px)" />
+
+  <!-- App Window Container -->
+  <g transform="translate(35, 30)">
+    <!-- Window Outer Card and Border -->
+    <rect width="1130" height="690" rx="14" fill="#090d16" stroke="#1e293b" stroke-width="1.5" />
+
+    <!-- Window Top Header Bar -->
+    <path d="M 0 14 Q 0 0 14 0 L 1116 0 Q 1130 0 1130 14 L 1130 46 L 0 46 Z" fill="#0d1424" stroke="#1e293b" stroke-width="1" />
+    
+    <!-- Traffic Light Buttons -->
+    <circle cx="25" cy="23" r="6" fill="#ef4444" />
+    <circle cx="45" cy="23" r="6" fill="#f59e0b" />
+    <circle cx="65" cy="23" r="6" fill="#10b981" />
+
+    <!-- Active Tab -->
+    <rect x="95" y="10" width="210" height="36" rx="6" fill="#172238" stroke="#334155" stroke-width="0.8" />
+    <circle cx="115" cy="28" r="4" fill="#00DC82" />
+    <text x="130" y="32" font-family="'Fira Code', monospace" font-size="12" fill="#e2e8f0" font-weight="500">production-dashboard.tsx</text>
+
+    <!-- Header Breadcrumbs / Status -->
+    <rect x="910" y="14" width="200" height="26" rx="13" fill="#131e33" stroke="#1e293b" />
+    <circle cx="925" cy="27" r="4" fill="#00DC82" />
+    <text x="938" y="31" font-family="'Fira Code', monospace" font-size="10.5" fill="#00DC82" font-weight="600">SYSTEM: ONLINE (60 FPS)</text>
+
+    <!-- Left App Sidebar -->
+    <g transform="translate(0, 46)">
+      <rect width="210" height="644" fill="#080c14" stroke="#1e293b" stroke-width="1" />
+      
+      <!-- User Profile / Project Pill -->
+      <rect x="18" y="20" width="174" height="40" rx="8" fill="#111a2e" stroke="#1e293b" />
+      <rect x="26" y="27" width="26" height="26" rx="6" fill="#00DC82" fill-opacity="0.2" stroke="#00DC82" stroke-width="1" />
+      <text x="34" y="44" font-family="'Space Grotesk', sans-serif" font-size="12" font-weight="bold" fill="#00DC82">&lt;/&gt;</text>
+      <text x="60" y="37" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="bold" fill="#f8fafc">System Console</text>
+      <text x="60" y="50" font-family="sans-serif" font-size="9" fill="#94a3b8">Interactive Preview</text>
+
+      <!-- Sidebar Navigation Items -->
+      <g transform="translate(18, 80)">
+        <!-- Nav item 1: Active -->
+        <rect width="174" height="34" rx="6" fill="#1e293b" fill-opacity="0.8" stroke="#00DC82" stroke-width="0.8" />
+        <rect x="10" y="10" width="14" height="14" rx="3" fill="#00DC82" />
+        <text x="34" y="22" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#f8fafc">Main Dashboard</text>
+
+        <!-- Nav item 2 -->
+        <g transform="translate(0, 42)">
+          <rect width="174" height="32" rx="6" fill="transparent" />
+          <rect x="10" y="9" width="14" height="14" rx="3" fill="#334155" />
+          <text x="34" y="21" font-family="sans-serif" font-size="11.5" fill="#94a3b8">Real-Time Analytics</text>
+        </g>
+
+        <!-- Nav item 3 -->
+        <g transform="translate(0, 80)">
+          <rect width="174" height="32" rx="6" fill="transparent" />
+          <rect x="10" y="9" width="14" height="14" rx="3" fill="#334155" />
+          <text x="34" y="21" font-family="sans-serif" font-size="11.5" fill="#94a3b8">Telemetry Feeds</text>
+        </g>
+
+        <!-- Nav item 4 -->
+        <g transform="translate(0, 118)">
+          <rect width="174" height="32" rx="6" fill="transparent" />
+          <rect x="10" y="9" width="14" height="14" rx="3" fill="#334155" />
+          <text x="34" y="21" font-family="sans-serif" font-size="11.5" fill="#94a3b8">Database &amp; Logs</text>
+        </g>
+
+        <!-- Nav item 5 -->
+        <g transform="translate(0, 156)">
+          <rect width="174" height="32" rx="6" fill="transparent" />
+          <rect x="10" y="9" width="14" height="14" rx="3" fill="#334155" />
+          <text x="34" y="21" font-family="sans-serif" font-size="11.5" fill="#94a3b8">System Settings</text>
+        </g>
+      </g>
+
+      <!-- Sidebar Bottom Info -->
+      <g transform="translate(18, 560)">
+        <rect width="174" height="60" rx="8" fill="#101827" stroke="#1e293b" />
+        <text x="14" y="24" font-family="'Fira Code', monospace" font-size="9" fill="#00DC82">API CONNECTED</text>
+        <text x="14" y="42" font-family="sans-serif" font-size="10" fill="#cbd5e1">Engine: v2.4.0</text>
+        <circle cx="150" cy="30" r="5" fill="#00DC82" />
+      </g>
+    </g>
+
+    <!-- Main Workspace Content -->
+    <g transform="translate(230, 64)">
+      
+      <!-- Top Metrics Row: 4 Metric Cards -->
+      <g transform="translate(0, 0)">
+        <!-- Metric 1 -->
+        <rect width="210" height="88" rx="8" fill="url(#card-grad)" stroke="#1e293b" stroke-width="1" />
+        <text x="16" y="26" font-family="sans-serif" font-size="11" font-weight="500" fill="#94a3b8">Detection Accuracy</text>
+        <text x="16" y="58" font-family="'Space Grotesk', sans-serif" font-size="24" font-weight="bold" fill="#00DC82">98.4%</text>
+        <rect x="150" y="16" width="44" height="18" rx="9" fill="#00DC82" fill-opacity="0.15" />
+        <text x="159" y="29" font-family="'Fira Code', monospace" font-size="9" fill="#00DC82" font-weight="600">+4.2%</text>
+
+        <!-- Metric 2 -->
+        <g transform="translate(225, 0)">
+          <rect width="210" height="88" rx="8" fill="url(#card-grad)" stroke="#1e293b" stroke-width="1" />
+          <text x="16" y="26" font-family="sans-serif" font-size="11" font-weight="500" fill="#94a3b8">Real-Time Ingestion</text>
+          <text x="16" y="58" font-family="'Space Grotesk', sans-serif" font-size="24" font-weight="bold" fill="#38bdf8">14.2k</text>
+          <text x="100" y="58" font-family="sans-serif" font-size="12" fill="#64748b">ops/sec</text>
+        </g>
+
+        <!-- Metric 3 -->
+        <g transform="translate(450, 0)">
+          <rect width="210" height="88" rx="8" fill="url(#card-grad)" stroke="#1e293b" stroke-width="1" />
+          <text x="16" y="26" font-family="sans-serif" font-size="11" font-weight="500" fill="#94a3b8">End-to-End Latency</text>
+          <text x="16" y="58" font-family="'Space Grotesk', sans-serif" font-size="24" font-weight="bold" fill="#f8fafc">18<tspan font-size="14" fill="#94a3b8">ms</tspan></text>
+          <rect x="145" y="16" width="50" height="18" rx="9" fill="#10b981" fill-opacity="0.15" />
+          <text x="154" y="29" font-family="'Fira Code', monospace" font-size="9" fill="#10b981" font-weight="600">STABLE</text>
+        </g>
+
+        <!-- Metric 4 -->
+        <g transform="translate(675, 0)">
+          <rect width="210" height="88" rx="8" fill="url(#card-grad)" stroke="#1e293b" stroke-width="1" />
+          <text x="16" y="26" font-family="sans-serif" font-size="11" font-weight="500" fill="#94a3b8">Data Reliability</text>
+          <text x="16" y="58" font-family="'Space Grotesk', sans-serif" font-size="24" font-weight="bold" fill="#00DC82">99.98%</text>
+        </g>
+      </g>
+
+      <!-- Center Big Chart Panel -->
+      <g transform="translate(0, 104)">
+        <rect width="885" height="300" rx="10" fill="url(#card-grad)" stroke="#1e293b" stroke-width="1" />
+        
+        <!-- Chart Header -->
+        <text x="20" y="32" font-family="'Space Grotesk', sans-serif" font-size="15" font-weight="bold" fill="#f1f5f9">Live Telemetry &amp; Stream Visualizer</text>
+        <text x="20" y="49" font-family="sans-serif" font-size="11" fill="#94a3b8">Continuous data pipeline stream monitoring</text>
+        
+        <!-- Legend Pills -->
+        <g transform="translate(680, 20)">
+          <circle cx="8" cy="10" r="4" fill="#00DC82" />
+          <text x="18" y="14" font-family="sans-serif" font-size="10" fill="#cbd5e1">Ingested Feed</text>
+          <circle cx="110" cy="10" r="4" fill="#38bdf8" />
+          <text x="120" y="14" font-family="sans-serif" font-size="10" fill="#cbd5e1">AI Inference</text>
+        </g>
+
+        <!-- Vector Area Waveform Line Chart -->
+        <g transform="translate(20, 65)">
+          <!-- Grid Lines Inside Chart -->
+          <line x1="0" y1="40" x2="845" y2="40" stroke="#334155" stroke-width="0.7" stroke-dasharray="4 4" opacity="0.4" />
+          <line x1="0" y1="90" x2="845" y2="90" stroke="#334155" stroke-width="0.7" stroke-dasharray="4 4" opacity="0.4" />
+          <line x1="0" y1="140" x2="845" y2="140" stroke="#334155" stroke-width="0.7" stroke-dasharray="4 4" opacity="0.4" />
+          <line x1="0" y1="190" x2="845" y2="190" stroke="#334155" stroke-width="0.7" opacity="0.6" />
+
+          <!-- Area Fill -->
+          <path d="M 0 170 Q 70 140 140 155 T 280 110 T 420 85 T 560 120 T 700 65 T 845 90 L 845 190 L 0 190 Z" fill="url(#chart-area)" />
+          
+          <!-- Line 1: Ingested Feed (Green) -->
+          <path d="M 0 170 Q 70 140 140 155 T 280 110 T 420 85 T 560 120 T 700 65 T 845 90" fill="none" stroke="#00DC82" stroke-width="2.5" />
+
+          <!-- Line 2: Inference (Blue) -->
+          <path d="M 0 185 Q 70 160 140 170 T 280 140 T 420 115 T 560 140 T 700 95 T 845 120" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 3" />
+
+          <!-- Data Points -->
+          <circle cx="280" cy="110" r="5" fill="#00DC82" stroke="#090d16" stroke-width="2" />
+          <circle cx="420" cy="85" r="5" fill="#00DC82" stroke="#090d16" stroke-width="2" />
+          <circle cx="700" cy="65" r="5" fill="#00DC82" stroke="#090d16" stroke-width="2" />
+
+          <!-- Floating Data Tooltip -->
+          <g transform="translate(640, 15)">
+            <rect width="120" height="38" rx="6" fill="#090d16" stroke="#00DC82" stroke-width="1" />
+            <text x="10" y="16" font-family="'Fira Code', monospace" font-size="9.5" fill="#00DC82" font-weight="600">PEAK INFERENCE</text>
+            <text x="10" y="30" font-family="'Space Grotesk', sans-serif" font-size="11" fill="#f8fafc">18.4ms · 99.2%</text>
+          </g>
+        </g>
+      </g>
+
+      <!-- Bottom Code and Terminal Console Panel -->
+      <g transform="translate(0, 416)">
+        <rect width="885" height="195" rx="8" fill="#080c14" stroke="#1e293b" stroke-width="1" />
+        
+        <!-- Console Header -->
+        <rect width="885" height="30" rx="8" fill="#0d1424" stroke="#1e293b" stroke-width="0.8" />
+        <circle cx="16" cy="15" r="3.5" fill="#00DC82" />
+        <text x="28" y="19" font-family="'Fira Code', monospace" font-size="10.5" fill="#94a3b8">INTEGRATED TERMINAL · EVENT LOG</text>
+
+        <!-- Log Lines -->
+        <g transform="translate(18, 50)" font-family="'Fira Code', monospace" font-size="11">
+          <text y="0" fill="#64748b">[09:42:01.12]</text>
+          <text x="120" y="0" fill="#00DC82">INFO</text>
+          <text x="175" y="0" fill="#cbd5e1">WebSocket channel established: ws://telemetry.local:8080/v1/stream</text>
+
+          <text y="24" fill="#64748b">[09:42:01.35]</text>
+          <text x="120" y="24" fill="#38bdf8">MODELS</text>
+          <text x="175" y="24" fill="#cbd5e1">Tensor engine loaded: weights initialized in 142ms across 4 compute units</text>
+
+          <text y="48" fill="#64748b">[09:42:02.04]</text>
+          <text x="120" y="48" fill="#00DC82">SYNC</text>
+          <text x="175" y="48" fill="#cbd5e1">State snapshot persisted: records structured and verified zero transcription error</text>
+
+          <text y="72" fill="#64748b">[09:42:02.88]</text>
+          <text x="120" y="72" fill="#e2e8f0">STATUS</text>
+          <text x="175" y="72" fill="#00DC82">&gt;&gt; Ready for user commands · Pipeline active</text>
+        </g>
+      </g>
+      
+    </g>
+  </g>
+
+  <!-- Centered Floating Banner: Template Indicator -->
+  <g transform="translate(420, 680)">
+    <rect width="360" height="34" rx="17" fill="#090d16" fill-opacity="0.95" stroke="#00DC82" stroke-width="1.2" />
+    <circle cx="20" cy="17" r="4" fill="#00DC82" />
+    <text x="34" y="21" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600" fill="#f8fafc">TEMPLATE PREVIEW · MULTI-PAGE SCREENSHOTS</text>
+  </g>
+</svg>

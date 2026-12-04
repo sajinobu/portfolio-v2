@@ -38,6 +38,28 @@ export const videoProjects = [
     note: "Episode 8 of The Shift animated documentary series.",
   },
   {
+    id: "magnetic-poles",
+    title: "The Pole Flip.",
+    subtitle: "The Shift Ep. 13 · Animated short",
+    category: "Animated Shorts",
+    duration: 79,
+    description:
+      "A what-if scientific documentary exploring what happens if Earth's magnetic poles suddenly reverse, from weakened solar shielding and migrating wildlife disorientation to global grid collapse.",
+    techniques: ["Google Flow", "Google Veo 3", "Remotion", "Visual storytelling", "ElevenLabs"],
+    note: "Episode 13 of The Shift animated documentary series.",
+  },
+  {
+    id: "no-more-moon",
+    title: "No More Moon.",
+    subtitle: "The Shift Ep. 15 · Animated short",
+    category: "Animated Shorts",
+    duration: 69,
+    description:
+      "An alternate-science documentary short tracing the catastrophic chain reaction of a lunar disappearance—shrinking ocean tides, disoriented nocturnal wildlife, and extreme climate whiplash.",
+    techniques: ["Google Flow", "Google Veo 3", "Remotion", "Visual storytelling", "ElevenLabs"],
+    note: "Episode 15 of The Shift animated documentary series.",
+  },
+  {
     id: "anker-maggo",
     title: "10% battery hook.",
     subtitle: "Anker 622 MagGo · AI UGC ad",
@@ -58,6 +80,39 @@ export const videoProjects = [
       "A high-retention AI UGC creator advertisement demonstrating VoxLearn's core platform features with synchronized animated captions and mobile-first hooks.",
     techniques: ["AI UGC", "Product demonstration", "Short-form pacing", "Remotion"],
     note: "A mobile-first AI creator promotional video for VoxLearn.",
+  },
+  {
+    id: "artery-mannequin-ugc",
+    title: "Clear the arteries.",
+    subtitle: "Wellness & Nutrition · AI UGC ad",
+    category: "AI UGC",
+    duration: 40,
+    description:
+      "A scroll-stopping AI UGC wellness reel pairing an attention-grabbing visual mannequin hook with a clean kitchen smoothie demonstration and synchronized kinetic captions.",
+    techniques: ["AI UGC", "Visual hook", "Kinetic captions", "Short-form pacing", "Remotion"],
+    note: "An AI UGC wellness advertisement study.",
+  },
+  {
+    id: "clear-nootropic-ugc",
+    title: "Beat the cortisol crash.",
+    subtitle: "Adaptogen Nootropic · AI UGC ad",
+    category: "AI UGC",
+    duration: 48,
+    description:
+      "A cinematic AI UGC supplement commercial contrasting afternoon burnout with calm, steady focus, featuring a glowing 3D capsule breakdown and story-driven captioning.",
+    techniques: ["AI UGC", "Cinematic pacing", "Product visual", "Kinetic captions", "Remotion"],
+    note: "An AI UGC nootropic supplement commercial study.",
+  },
+  {
+    id: "horse-steam-brush-ugc",
+    title: "Barn shedding hack.",
+    subtitle: "Horse Steam Brush · AI UGC ad",
+    category: "AI UGC",
+    duration: 30,
+    description:
+      "A creator-style AI UGC product ad demonstrating a misting horse grooming brush in a sunlit barn, combining authentic lifestyle framing, close-up product demos, and punchy captions.",
+    techniques: ["AI UGC", "Product demonstration", "Lifestyle framing", "Short-form pacing"],
+    note: "An AI UGC equestrian grooming product study.",
   },
   {
     id: "sofa-sliders",
@@ -91,6 +146,39 @@ export const videoProjects = [
       "A punchy, 16-second social clip highlighting pet-friendly, scratch-resistant sofa fabric with zoom cuts and bold on-screen callouts.",
     techniques: ["Feature spotlight", "Quick cuts", "Mobile-first pacing"],
     note: "Promotional social video produced for a furniture brand.",
+  },
+  {
+    id: "luxury-rugs",
+    title: "Luxury large rugs.",
+    subtitle: "Furniture Store · Product spotlight",
+    category: "Short-form",
+    duration: 34,
+    description:
+      "A promotional showroom walkthrough highlighting ornate large area rugs with bold price hooks, dynamic word-highlighted captions, and close-up fabric detail cuts.",
+    techniques: ["Short-form pacing", "Caption styling", "Price hook", "Vertical reframing"],
+    note: "Promotional short-form social video produced for a furniture brand.",
+  },
+  {
+    id: "recliner-sofa-offer",
+    title: "Recliner sofa offer.",
+    subtitle: "Furniture Store · Showroom promo",
+    category: "Short-form",
+    duration: 18,
+    description:
+      "A fast-paced 18-second showroom promotional reel spotlighting a recliner sofa deal with punchy opening text, kinetic blue-highlighted captions, and tight cuts.",
+    techniques: ["Promotional reel", "Quick cuts", "Kinetic captions", "Mobile-first pacing"],
+    note: "Promotional short-form social video produced for a furniture brand.",
+  },
+  {
+    id: "three-recliners-sofa",
+    title: "3 recliners in one sofa.",
+    subtitle: "Furniture Store · Feature walkthrough",
+    category: "Short-form",
+    duration: 23,
+    description:
+      "A feature-focused showroom reel showcasing a multi-recliner sofa with LED underglow, hidden armrest storage, wireless charging, and synchronized promotional captions.",
+    techniques: ["Feature walkthrough", "Kinetic captions", "Showroom editing", "Vertical framing"],
+    note: "Promotional short-form social video produced for a furniture brand.",
   },
   {
     id: "akon",
