@@ -60,6 +60,39 @@ export const videoProjects = [
     note: "Episode 15 of The Shift animated documentary series.",
   },
   {
+    id: "subway-marathon",
+    title: "The Subway Marathon.",
+    subtitle: "Ep. 23 · 3D animated short",
+    category: "Animated Shorts",
+    duration: 62,
+    description:
+      "A humorous 3D animated historical short recounting the infamous 1980 Boston Marathon subway shortcut, complete with expressive character animation, HUD status callouts, and synced captions.",
+    techniques: ["3D animation", "Character storytelling", "HUD graphics", "Kinetic captions"],
+    note: "Episode 23 animated history short.",
+  },
+  {
+    id: "eiffel-con",
+    title: "The Eiffel Tower Con.",
+    subtitle: "Ep. 26 · 3D animated short",
+    category: "Animated Shorts",
+    duration: 57,
+    description:
+      "A comedic 3D animated short telling the true story of con artist Victor Lustig selling the Eiffel Tower for scrap metal—and returning to Paris to try it a second time.",
+    techniques: ["3D animation", "Character storytelling", "HUD graphics", "Kinetic captions"],
+    note: "Episode 26 animated history short.",
+  },
+  {
+    id: "db-cooper",
+    title: "The D.B. Cooper Heist.",
+    subtitle: "Ep. 50 · 3D animated short",
+    category: "Animated Shorts",
+    duration: 49,
+    description:
+      "A 3D animated mystery short recreating the unsolved 1971 Flight 305 skyjacking, from the $200,000 ransom demand on the Seattle tarmac to D.B. Cooper vanishing into the storm.",
+    techniques: ["3D animation", "Character storytelling", "HUD graphics", "Kinetic captions"],
+    note: "Episode 50 animated history short.",
+  },
+  {
     id: "anker-maggo",
     title: "10% battery hook.",
     subtitle: "Anker 622 MagGo · AI UGC ad",
@@ -113,6 +146,17 @@ export const videoProjects = [
       "A creator-style AI UGC product ad demonstrating a misting horse grooming brush in a sunlit barn, combining authentic lifestyle framing, close-up product demos, and punchy captions.",
     techniques: ["AI UGC", "Product demonstration", "Lifestyle framing", "Short-form pacing"],
     note: "An AI UGC equestrian grooming product study.",
+  },
+  {
+    id: "velohydrate-ugc",
+    title: "Smart glow hydration.",
+    subtitle: "VeloHydrate · AI UGC ad",
+    category: "AI UGC",
+    duration: 15,
+    description:
+      "A punchy 15-second AI UGC product ad contrasting disposable plastic bottles with a matte-black smart insulated bottle featuring cyan LED glow reminders, ice-splash visuals, and bold captions.",
+    techniques: ["AI UGC", "Product visual", "Kinetic captions", "Short-form pacing"],
+    note: "An AI UGC product advertising study for VeloHydrate.",
   },
   {
     id: "sofa-sliders",
@@ -190,6 +234,18 @@ export const videoProjects = [
       "A conversation shaped into a focused short, with speaker cuts, bold captions, and a clear opening hook.",
     techniques: ["Clip selection", "Caption styling", "Vertical reframing"],
     note: "An independent editing study using an excerpt from the BILF podcast. No client relationship or endorsement implied.",
+  },
+  {
+    id: "bmw-m5-cs",
+    title: "Darkest Nights.",
+    subtitle: "BMW M5 CS · 3D automotive showcase",
+    category: "Motion",
+    duration: 13,
+    landscape: true,
+    description:
+      "A moody 4K 60fps automotive showcase featuring a matte-black BMW M5 CS on a mist-covered night road, blending dramatic headlight lighting, low-angle tracking shots, and cinematic camera orbits.",
+    techniques: ["3D animation", "Automotive visuals", "Cinematic lighting", "Camera motion"],
+    note: "A personal 3D automotive motion study. No brand affiliation or endorsement implied.",
   },
   {
     id: "electric-cars",
