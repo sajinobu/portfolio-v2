@@ -20,21 +20,27 @@ export const softwareProjects = [
     pages: [
       {
         pageNumber: 1,
-        title: 'Traffic Analytics & Flow Monitor',
-        caption: 'Real-time vehicle density graph, automated count telemetry, and active camera feeds.',
-        image: '/media/software-placeholder.svg'
+        title: 'System Dashboard & Spatial Node Map',
+        caption: 'Real-time hardware telemetry, active camera node registry, and interactive spatial node positioning.',
+        image: '/media/neurasense-dashboard.jpg'
       },
       {
         pageNumber: 2,
-        title: 'Computer Vision Inference Feed',
-        caption: 'YOLOv8 object detection bounding boxes and class classification overlay stream.',
-        image: '/media/software-placeholder.svg'
+        title: 'Live Monitoring & Stream Controls',
+        caption: 'Python-powered YOLO computer vision stream processor with HLS/M3U8 injection and database camera bindings.',
+        image: '/media/neurasense-live-monitoring.png'
       },
       {
         pageNumber: 3,
-        title: 'System Architecture & Data Pipelines',
-        caption: 'Backend processing node metrics, inference latency benchmarks, and API status.',
-        image: '/media/software-placeholder.svg'
+        title: 'Traffic Analytics & Flow Distribution',
+        caption: 'Live vehicle classification metrics, average speed telemetry, carbon footprint estimates, and hourly flow charts.',
+        image: '/media/neurasense-analytics.png'
+      },
+      {
+        pageNumber: 4,
+        title: 'Detection Audit Trail Ledger',
+        caption: 'Searchable live detection ledger logging timestamps, source cameras, vehicle classes, confidence scores, and speeds.',
+        image: '/media/neurasense-audit-trail.png'
       }
     ]
   },
@@ -59,19 +65,37 @@ export const softwareProjects = [
         pageNumber: 1,
         title: 'Administrator Workforce Overview',
         caption: 'Live attendance stats, clocked-in counts, and real-time employee activity feed.',
-        image: '/media/clocket-preview.png'
+        image: '/media/clocket-dashboard.png'
       },
       {
         pageNumber: 2,
-        title: 'Employee Self-Service Portal',
-        caption: 'One-click clock-in interface, personal shift history, and timecard calendar.',
-        image: '/media/software-placeholder.svg'
+        title: 'Daily Attendance Logs',
+        caption: 'Employee clock-in and clock-out timestamps, geolocation tags, status badges, and filters.',
+        image: '/media/clocket-attendance-logs.png'
       },
       {
         pageNumber: 3,
-        title: 'Attendance Reports & Audit Logs',
-        caption: 'Exportable payroll logs, team filter metrics, and Firestore synchronization status.',
-        image: '/media/software-placeholder.svg'
+        title: 'Live GPS Tracking Map',
+        caption: 'Interactive map monitoring active employee sessions alongside a searchable workforce sidebar.',
+        image: '/media/clocket-live-tracking.png'
+      },
+      {
+        pageNumber: 4,
+        title: 'Analytics & Insights',
+        caption: 'Weekly attendance trends, on-time rate metrics, productive hours, and live workforce breakdown.',
+        image: '/media/clocket-analytics.png'
+      },
+      {
+        pageNumber: 5,
+        title: 'Employee Profile & Schedule',
+        caption: 'Individual shift schedules, average check-in times, logged hours, and recent attendance history.',
+        image: '/media/clocket-employee-profile.png'
+      },
+      {
+        pageNumber: 6,
+        title: 'Team Overview & Management',
+        caption: 'Team-level attendance metrics, leader assignment, active member rosters, and daily time logs.',
+        image: '/media/clocket-team-overview.png'
       }
     ]
   },
@@ -95,98 +119,52 @@ export const softwareProjects = [
     pages: [
       {
         pageNumber: 1,
-        title: 'Interactive Transit Map & Route Tracking',
-        caption: 'Live vehicle markers, polyline route paths, and nearby passenger boarding stops.',
-        image: '/media/software-placeholder.svg'
-      },
-      {
-        pageNumber: 2,
-        title: 'Vehicle Telemetry & Commuter ETA',
-        caption: 'Real-time distance calculation, expected arrival times, and passenger capacity indicators.',
-        image: '/media/software-placeholder.svg'
-      },
-      {
-        pageNumber: 3,
-        title: 'Transit Administration & Node Logs',
-        caption: 'Fleet overview dashboard showing active e-jeepneys, route assignments, and driver states.',
-        image: '/media/software-placeholder.svg'
+        title: 'AbangPH Video Demo',
+        caption: 'Full walkthrough of live e-jeepney GPS tracking, route display, and commuter ETA features.',
+        youtubeId: 'aQnoV9TrqbM',
+        image: 'https://img.youtube.com/vi/aQnoV9TrqbM/hqdefault.jpg'
       }
     ]
   },
   {
     id: 4,
-    title: 'MetroRun',
-    role: 'Game Developer & Team Leader',
-    description: 'A stylized 3D endless runner game set in Metro Manila. Engineered custom game mechanics, responsive lane-switching logic, and Philippine-inspired obstacles.',
-    techStack: ['Unity', 'C#', '3D Modeling'],
+    title: 'Vectis',
+    role: 'Full-Stack Developer',
+    description: 'An operational asset verification and transactional invoicing hub for creative post-production teams. Streamlines client management, SHA-256 verified deliverable uploads, and atomic invoicing workflows.',
+    techStack: ['Java', 'Spring Boot', 'Angular', 'PostgreSQL'],
     links: [
-      { label: 'GitHub', url: 'https://github.com/sajinobu' }
+      { label: 'Live Demo', url: 'https://vectis-drab.vercel.app/' },
+      { label: 'GitHub', url: 'https://github.com/sajinobu/vectis-spring-angular' }
     ],
     features: [
-      'Custom 3-lane physics controller with responsive jump, slide, and lane-switching mechanics.',
-      'Procedural level generation algorithm dynamically spawning obstacles and collectibles.',
-      'Culturally authentic 3D environment assets depicting familiar landmarks and transit.',
-      'Game state management for high score tracking, power-ups, and audio playback.'
+      'Raw parameterized SQL via Spring Boot 4 JdbcClient with explicit @Transactional(READ_COMMITTED) boundaries.',
+      'O(1)-memory streaming deliverable uploads with SHA-256 checksum verification and FOR UPDATE version locking.',
+      'Atomic invoicing engine with SELECT FOR UPDATE double-billing protection and strict DRAFT → ISSUED → PAID / VOID state transitions.',
+      'Signal-based Angular UI featuring optimistic status updates with rollback, Reactive Forms, and RFC 7807 error handling.'
     ],
     pages: [
       {
         pageNumber: 1,
-        title: 'Gameplay Action & Lane Mechanics',
-        caption: 'Player character running through Metro Manila streets avoiding oncoming obstacles.',
-        image: '/media/software-placeholder.svg'
+        title: 'Clients Directory & Rate Management',
+        caption: 'Active client accounts stored in PostgreSQL with searchable contacts, hourly billing rates, and project counts.',
+        image: '/media/vectis-clients.png'
       },
       {
         pageNumber: 2,
-        title: 'Level Spawner & Asset Inspector',
-        caption: 'Procedural segment generation, modular road tiles, and dynamic hazard collision boxes.',
-        image: '/media/software-placeholder.svg'
+        title: 'Projects & Deliverable Progress',
+        caption: 'Client-scoped project cards tracking budgets, deliverable approval ratios, status states, and deadlines.',
+        image: '/media/vectis-projects.png'
       },
       {
         pageNumber: 3,
-        title: 'Game Loop Architecture & Score System',
-        caption: 'C# event dispatcher handling game over states, score persistence, and leaderboard logic.',
-        image: '/media/software-placeholder.svg'
+        title: 'Vectis Console — Sign In & Demo Access',
+        caption: 'Multi-tenant authentication portal with isolated studio workspaces and 1-click recruiter demo access.',
+        image: '/media/vectis-login.png'
       }
     ]
   },
   {
     id: 5,
-    title: 'Concor',
-    role: 'Frontend Developer & Team Leader',
-    description: 'A responsive, frontend-only e-commerce web application. Designed and engineered the user interface with a focus on modern layouts, seamless product browsing, and an intuitive cart experience.',
-    techStack: ['HTML', 'CSS', 'JavaScript'],
-    links: [
-      { label: 'GitHub', url: 'https://github.com/sajinobu' }
-    ],
-    features: [
-      'Clean product catalog with category filtering, real-time search, and price range sorting.',
-      'Persistent shopping cart powered by browser local storage with instant quantity calculations.',
-      'Responsive design adapting from mobile viewports to ultra-wide displays.',
-      'Accessible form validation for mock checkout and customer shipping details.'
-    ],
-    pages: [
-      {
-        pageNumber: 1,
-        title: 'Storefront Catalog & Grid Layout',
-        caption: 'Featured products showcase, quick-view modal triggers, and category filter bars.',
-        image: '/media/software-placeholder.svg'
-      },
-      {
-        pageNumber: 2,
-        title: 'Interactive Shopping Cart & Summary',
-        caption: 'Slide-out cart drawer, dynamic price recalculation, and discount code application.',
-        image: '/media/software-placeholder.svg'
-      },
-      {
-        pageNumber: 3,
-        title: 'Checkout Flow & Order Validation',
-        caption: 'Multi-step form stepper, shipping input verification, and receipt summary view.',
-        image: '/media/software-placeholder.svg'
-      }
-    ]
-  },
-  {
-    id: 6,
     title: 'RFID Attendance System',
     role: 'Hardware/Software Engineer',
     description: 'An automated attendance tracking system engineered using RFID technology. Bridged hardware and software by syncing physical card scans with a robust backend database to log real-time entry and exit data.',
@@ -204,21 +182,10 @@ export const softwareProjects = [
     pages: [
       {
         pageNumber: 1,
-        title: 'Hardware Circuit & Card Reader Assembly',
-        caption: 'Arduino microcontroller, RC522 RFID scanner module, and status LED indicator breadboard.',
-        image: '/media/software-placeholder.svg'
-      },
-      {
-        pageNumber: 2,
-        title: 'Database Schema & Log Ingestion',
-        caption: 'MySQL schema mapping card UIDs to user identity records, department, and timestamps.',
-        image: '/media/software-placeholder.svg'
-      },
-      {
-        pageNumber: 3,
-        title: 'Firmware Logic & Serial Communication',
-        caption: 'C++ event loop handling antenna interrupts, UID validation, and serial data transmission.',
-        image: '/media/software-placeholder.svg'
+        title: 'RFID Attendance System Video Demo',
+        caption: 'Live hardware demonstration showing RFID card scanning, audio-visual feedback, and real-time MySQL logging.',
+        youtubeId: 'x6kIVUEeyDc',
+        image: 'https://img.youtube.com/vi/x6kIVUEeyDc/hqdefault.jpg'
       }
     ]
   }

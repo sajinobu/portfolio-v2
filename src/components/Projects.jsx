@@ -37,22 +37,16 @@ const softwareProjects = [
   },
   {
     id: 4,
-    title: 'MetroRun',
-    role: 'Game Developer & Team Leader',
-    description: 'A stylized 3D endless runner game set in Metro Manila. Engineered custom game mechanics, responsive lane-switching logic.',
-    techStack: ['Unity', 'C#', '3D Modeling'],
-    links: []
+    title: 'Vectis',
+    role: 'Full-Stack Developer',
+    description: 'An operational asset verification and transactional invoicing hub for creative post-production teams. Streamlines client management, SHA-256 verified deliverable uploads, and atomic invoicing workflows.',
+    techStack: ['Java', 'Spring Boot', 'Angular', 'PostgreSQL'],
+    links: [
+      { label: 'Live Demo', url: 'https://vectis-drab.vercel.app/' }
+    ]
   },
   {
     id: 5,
-    title: 'Concor',
-    role: 'Frontend Developer & Team Leader',
-    description: 'A responsive, frontend-only e-commerce web application. Designed and engineered the user interface with a focus on modern layouts, seamless product browsing, and an intuitive cart experience.',
-    techStack: ['HTML', 'CSS', 'JavaScript'],
-    links: []
-  },
-  {
-    id: 6,
     title: 'RFID Attendance System',
     role: 'Hardware/Software Engineer',
     description: 'An automated attendance tracking system engineered using RFID technology. Bridged hardware and software by syncing physical card scans with a robust backend database to log real-time entry and exit data.',
@@ -62,7 +56,7 @@ const softwareProjects = [
     ]
   },
   {
-    id: 7,
+    id: 6,
     title: 'F1 Telemetry Dashboard',
     role: 'Frontend Developer',
     award: '🚧 In Development',

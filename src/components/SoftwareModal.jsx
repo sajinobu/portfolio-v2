@@ -55,7 +55,7 @@ const SoftwareModal = ({ project, onClose }) => {
       role="dialog"
       aria-modal="true"
       aria-labelledby="modal-software-title"
-      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 md:p-6 bg-black/85 backdrop-blur-md transition-opacity animate-in fade-in duration-200 select-none"
+      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 md:p-6 bg-black/85 backdrop-blur-md transition-opacity animate-in fade-in duration-200"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
@@ -85,17 +85,29 @@ const SoftwareModal = ({ project, onClose }) => {
               </span>
             </div>
             <span className="px-2 py-0.5 rounded bg-white/10 text-white/90 text-[10.5px] font-semibold flex-shrink-0">
-              Page {currentPage + 1} of {pages.length}
+              {pages.length === 1 && currentView.youtubeId
+                ? 'Video Demo'
+                : `Page ${currentPage + 1} of ${pages.length}`}
             </span>
           </div>
 
-          {/* Screenshot Display Area with Left/Right Click Zones */}
+          {/* Media Display Area (Video Embed or Screenshot) with Left/Right Arrows */}
           <div className="relative w-full aspect-[16/10] sm:aspect-[16/10] bg-black/60 flex items-center justify-center overflow-hidden p-2">
-            <img
-              src={currentView.image}
-              alt={`${project.title} - ${currentView.title}`}
-              className="w-full h-full object-contain rounded-md shadow-inner transition-opacity duration-300"
-            />
+            {currentView.youtubeId ? (
+              <iframe
+                src={`https://www.youtube.com/embed/${currentView.youtubeId}?rel=0`}
+                title={`${project.title} - ${currentView.title}`}
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+                className="w-full h-full rounded-md border-0"
+              />
+            ) : (
+              <img
+                src={currentView.image}
+                alt={`${project.title} - ${currentView.title}`}
+                className="w-full h-full object-contain rounded-md shadow-inner transition-opacity duration-300"
+              />
+            )}
 
             {/* Prev Arrow */}
             {pages.length > 1 && (

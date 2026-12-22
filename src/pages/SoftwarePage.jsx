@@ -59,7 +59,11 @@ const SoftwarePage = ({ onBack, onOpenSoftware }) => {
                 {/* Hover overlay with button */}
                 <div className="absolute inset-0 bg-black/50 opacity-0 group-hover/thumb:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-xs">
                   <div className="px-3 py-1.5 rounded-full bg-brand-green text-dark-bg font-mono text-[11px] font-semibold flex items-center gap-1.5 shadow-lg transform translate-y-1 group-hover/thumb:translate-y-0 transition-transform">
-                    <span>View Overview ({project.pages?.length || 3} Pages)</span>
+                    <span>
+                      {project.pages?.length === 1 && project.pages[0]?.youtubeId
+                        ? 'View Overview (Video Demo)'
+                        : `View Overview (${project.pages?.length || 3} ${(project.pages?.length || 3) === 1 ? 'Page' : 'Pages'})`}
+                    </span>
                     <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                     </svg>
@@ -68,7 +72,9 @@ const SoftwarePage = ({ onBack, onOpenSoftware }) => {
 
                 {/* Page count pill */}
                 <span className="absolute top-2 right-2 font-mono text-[9.5px] font-semibold bg-black/80 backdrop-blur-sm text-brand-green border border-brand-green/30 px-2 py-0.5 rounded">
-                  {project.pages?.length || 3} Pages
+                  {project.pages?.length === 1 && project.pages[0]?.youtubeId
+                    ? 'Video Demo'
+                    : `${project.pages?.length || 3} ${(project.pages?.length || 3) === 1 ? 'Page' : 'Pages'}`}
                 </span>
               </div>
 
