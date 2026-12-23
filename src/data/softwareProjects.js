@@ -145,20 +145,38 @@ export const softwareProjects = [
     pages: [
       {
         pageNumber: 1,
-        title: 'Clients Directory & Rate Management',
-        caption: 'Active client accounts stored in PostgreSQL with searchable contacts, hourly billing rates, and project counts.',
-        image: '/media/vectis-clients.png'
+        title: 'Studio Operations Overview',
+        caption: 'Live snapshot of active clients, projects, deliverable approval rates, invoice pipeline breakdown, and delivery progress.',
+        image: '/media/vectis-overview.jpg'
       },
       {
         pageNumber: 2,
+        title: 'Clients Directory & Rate Management',
+        caption: 'Active client accounts with searchable contacts, hourly billing rates, and associated project counts.',
+        image: '/media/vectis-clients.png'
+      },
+      {
+        pageNumber: 3,
         title: 'Projects & Deliverable Progress',
         caption: 'Client-scoped project cards tracking budgets, deliverable approval ratios, status states, and deadlines.',
         image: '/media/vectis-projects.png'
       },
       {
-        pageNumber: 3,
-        title: 'Vectis Console — Sign In & Demo Access',
-        caption: 'Multi-tenant authentication portal with isolated studio workspaces and 1-click recruiter demo access.',
+        pageNumber: 4,
+        title: 'Transactional Invoice Ledger',
+        caption: 'Status-filtered invoice tracking across DRAFT, ISSUED, PAID, and VOID states with atomic billing totals.',
+        image: '/media/vectis-invoices.png'
+      },
+      {
+        pageNumber: 5,
+        title: 'Workflow & Asset Verification Guide',
+        caption: 'End-to-end 4-step studio pipeline from client onboarding and SHA-256 version verification to deterministic invoicing.',
+        image: '/media/vectis-how-it-works.jpg'
+      },
+      {
+        pageNumber: 6,
+        title: 'Sign In & 1-Click Demo Access',
+        caption: 'Multi-tenant authentication portal with isolated studio workspaces and instant demo login.',
         image: '/media/vectis-login.png'
       }
     ]
