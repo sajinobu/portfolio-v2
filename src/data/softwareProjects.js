@@ -137,10 +137,10 @@ export const softwareProjects = [
       { label: 'GitHub', url: 'https://github.com/sajinobu/vectis-spring-angular' }
     ],
     features: [
-      'Raw parameterized SQL via Spring Boot 4 JdbcClient with explicit @Transactional(READ_COMMITTED) boundaries.',
-      'O(1)-memory streaming deliverable uploads with SHA-256 checksum verification and FOR UPDATE version locking.',
-      'Atomic invoicing engine with SELECT FOR UPDATE double-billing protection and strict DRAFT → ISSUED → PAID / VOID state transitions.',
-      'Signal-based Angular UI featuring optimistic status updates with rollback, Reactive Forms, and RFC 7807 error handling.'
+      'Backend REST API built with Spring Boot and PostgreSQL using direct SQL queries for reliable data integrity.',
+      'Streamed file uploads with automatic SHA-256 verification and full deliverable version history.',
+      'Transactional invoicing workflow that prevents double-billing and enforces clear draft-to-paid status stages.',
+      'Responsive Angular interface with instant status updates, form validation, and clear error feedback.'
     ],
     pages: [
       {
