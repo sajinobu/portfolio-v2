@@ -60,6 +60,39 @@ export const videoProjects = [
     note: "Episode 15 of The Shift animated documentary series.",
   },
   {
+    id: "earphones-short",
+    title: "Isang Side ng Earphones.",
+    subtitle: "Blender 3D · Animated short",
+    category: "Animated Shorts",
+    duration: 54,
+    description:
+      "A stylized 3D animated short crafted in Blender following two friends who share wired earphones on late-night bus rides before drifting across time zones—until a 4:42 AM message plays their song again.",
+    techniques: ["Blender 3D", "Toon shading", "Emotional storytelling", "Cinematic lighting"],
+    note: "Original Blender 3D animated narrative short.",
+  },
+  {
+    id: "huling-shot",
+    title: "Huling Shot.",
+    subtitle: "Blender 3D · Animated short",
+    category: "Animated Shorts",
+    duration: 57,
+    description:
+      "A poignant 3D animated short about a disposable film camera kept in a drawer for five years with one frame left—until developing the roll reveals a quiet farewell photo and handwritten note.",
+    techniques: ["Blender 3D", "Toon shading", "Atmospheric lighting", "Narrative pacing"],
+    note: "Original Blender 3D animated narrative short.",
+  },
+  {
+    id: "pwesto-sa-bintana",
+    title: "Pwesto sa Bintana.",
+    subtitle: "Blender 3D · Animated short",
+    category: "Animated Shorts",
+    duration: 60,
+    description:
+      "An atmospheric 3D animated short set in a rainy corner café where two coffees at the window table turn into a three-year ritual, culminating in a hidden coaster note on the café's final day.",
+    techniques: ["Blender 3D", "Toon shading", "Rain & bokeh", "Visual storytelling"],
+    note: "Original Blender 3D animated narrative short.",
+  },
+  {
     id: "subway-marathon",
     title: "The Subway Marathon.",
     subtitle: "Ep. 23 · 3D animated short",
@@ -91,6 +124,39 @@ export const videoProjects = [
       "A 3D animated mystery short recreating the unsolved 1971 Flight 305 skyjacking, from the $200,000 ransom demand on the Seattle tarmac to D.B. Cooper vanishing into the storm.",
     techniques: ["3D animation", "Character storytelling", "HUD graphics", "Kinetic captions"],
     note: "Episode 50 animated history short.",
+  },
+  {
+    id: "balloonfest-86",
+    title: "Balloonfest ’86.",
+    subtitle: "Ep. 57 · 3D animated short",
+    category: "Animated Shorts",
+    duration: 56,
+    description:
+      "A colorful 3D animated history short recounting Cleveland's 1986 release of 1.5 million balloons—and how a sudden Lake Erie storm turned a world-record stunt into citywide chaos.",
+    techniques: ["3D animation", "Character storytelling", "HUD graphics", "Kinetic captions"],
+    note: "Episode 57 animated history short.",
+  },
+  {
+    id: "napoleon-rabbits",
+    title: "Napoleon vs. 3,000 Rabbits.",
+    subtitle: "Ep. 60 · 3D animated short",
+    category: "Animated Shorts",
+    duration: 60,
+    description:
+      "A comedic 3D animated short telling the absurd 1807 true story of Napoleon Bonaparte's celebratory rabbit hunt turning into a full retreat when 3,000 tame bunnies charged him for food.",
+    techniques: ["3D animation", "Character storytelling", "HUD graphics", "Kinetic captions"],
+    note: "Episode 60 animated history short.",
+  },
+  {
+    id: "fruit-police",
+    title: "The Fruit Police.",
+    subtitle: "3D comedy skit · Viral edit",
+    category: "Animated Shorts",
+    duration: 33,
+    description:
+      "A fast-paced 3D animated comedy skit with expressive fruit characters, sharp comic timing, color-coded kinetic captions, and a chaotic 'Fruit Police' arrest payoff.",
+    techniques: ["3D animation", "Comedy pacing", "Kinetic captions", "Sound & motion"],
+    note: "A viral short-form 3D animated comedy editing study.",
   },
   {
     id: "anker-maggo",
@@ -223,6 +289,50 @@ export const videoProjects = [
       "A feature-focused showroom reel showcasing a multi-recliner sofa with LED underglow, hidden armrest storage, wireless charging, and synchronized promotional captions.",
     techniques: ["Feature walkthrough", "Kinetic captions", "Showroom editing", "Vertical framing"],
     note: "Promotional short-form social video produced for a furniture brand.",
+  },
+  {
+    id: "showroom-day-in-life",
+    title: "Day in the Life.",
+    subtitle: "Furniture Store · Showroom vlog",
+    category: "Short-form",
+    duration: 49,
+    description:
+      "A fast-paced behind-the-scenes showroom vlog following a store owner from opening doors and pricing rug deals to coordinating same-day deliveries, cut with punchy blue-highlighted captions.",
+    techniques: ["Vlog pacing", "Kinetic captions", "Showroom editing", "Retention cuts"],
+    note: "Promotional short-form social video produced for a furniture brand.",
+  },
+  {
+    id: "burger-sofa",
+    title: "The Viral Burger Sofa.",
+    subtitle: "Furniture Store · Showroom promo",
+    category: "Short-form",
+    duration: 21,
+    description:
+      "A punchy 21-second vertical retail hook showcasing an ultra-plush 'burger sofa' with an immediate price callout, tight reaction cuts, and synchronized kinetic captions.",
+    techniques: ["Price hook", "Quick cuts", "Kinetic captions", "Mobile-first pacing"],
+    note: "Promotional short-form social video produced for a furniture brand.",
+  },
+  {
+    id: "grime-vr",
+    title: "Road to 1K in VR.",
+    subtitle: "Grime VR · Gaming creator edit",
+    category: "Short-form",
+    duration: 49,
+    description:
+      "A stylized VR gaming creator reel framed inside a custom sci-fi HUD overlay with animated milestone callouts, follow prompts, and punchy cyan-and-gold kinetic captions.",
+    techniques: ["Gaming HUD overlay", "Milestone callouts", "Kinetic captions", "Vertical framing"],
+    note: "An independent short-form gaming creator editing study.",
+  },
+  {
+    id: "gta6-ambush",
+    title: "Big Mistake.",
+    subtitle: "GTA VI · Action gaming edit",
+    category: "Short-form",
+    duration: 30,
+    description:
+      "A high-energy vertical action gaming edit with ambient blurred framing, bold opening hook typography, police radio HUD captions, and an explosive beat-synced climax.",
+    techniques: ["Action pacing", "Ambient framing", "HUD captions", "Beat-synced cuts"],
+    note: "An independent action gaming editing study.",
   },
   {
     id: "akon",
